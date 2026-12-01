@@ -1,0 +1,10 @@
+{
+  "name": "PulseStage Studio",
+  "description": "Zero-latency multi-track cloud DAW with genre-specific guitar and vocal FX, real-time monitoring, automated mastering, and login-free live collaboration.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
